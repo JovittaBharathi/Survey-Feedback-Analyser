@@ -1,4 +1,4 @@
-# Survey Feedback Analyzer
+# Survey Feedback Analyser
 
 ## Project Overview
 The Survey Feedback Analyzer is a Python-based project designed to collect, clean, organize, and analyze customer survey feedback. The project processes textual feedback and ratings to generate meaningful insights that help evaluate customer satisfaction and identify areas for improvement.
